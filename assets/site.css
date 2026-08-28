@@ -447,6 +447,32 @@ pre .c { color: var(--ink-42); }
 .flow li { display: flex; align-items: center; gap: 0.75rem; }
 .flow li:not(:last-child)::after { content: "\2192"; color: var(--mark); }
 
+/* ---- Screenshot ------------------------------------------------------------ */
+.shots {
+  display: grid;
+  gap: 1.1rem;
+  margin: 0;
+}
+
+@media (min-width: 860px) {
+  .shots--2 { grid-template-columns: 1fr 1fr; }
+}
+
+.shot {
+  margin: 0;
+  border: 1px solid var(--ink-16);
+  background: var(--paper-card);
+}
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--ink-60);
+  padding: 0.65rem 0.9rem;
+  border-top: 1px solid var(--ink-16);
+}
+
 /* ---- Footer -------------------------------------------------------------- */
 .foot {
   border-top: 1px solid var(--ink-16);
