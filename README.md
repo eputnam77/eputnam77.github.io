@@ -1,6 +1,6 @@
 # eputnam77.github.io
 
-Source for <https://eputnam77.github.io/> — a portfolio hub for seven open-source
+Source for <https://eputnam77.github.io/> — a portfolio hub for eight open-source
 projects covering document review and approval workflows, federal writing-standards
 validation, authoring tooling, and public-data dashboards.
 
@@ -15,7 +15,7 @@ index.html                              Hub: bio + project index
 assets/site.css                          Shared stylesheet
 projects/<slug>/index.html               One landing page per project
 robots.txt                               Crawl rules (search + AI agents)
-sitemap.xml                              All eight URLs
+sitemap.xml                              All nine URLs
 llms.txt                                 Plain-text digest for AI agents
 .nojekyll                                Serve files as-is, skip Jekyll
 ```
@@ -31,11 +31,12 @@ llms.txt                                 Plain-text digest for AI agents
 | TopStateHeatmap | [/projects/topstateheatmap/](https://eputnam77.github.io/projects/topstateheatmap/) | [repo](https://github.com/eputnam77/TopStateHeatmap) |
 | SellingPriceEstimator | [/projects/sellingpriceestimator/](https://eputnam77.github.io/projects/sellingpriceestimator/) | [repo](https://github.com/eputnam77/SellingPriceEstimator) |
 | GoYomi | [/projects/goyomi/](https://eputnam77.github.io/projects/goyomi/) | [repo](https://github.com/eputnam77/GoYomi) |
+| PieceFirst Chess | [/projects/piecefirstchess/](https://eputnam77.github.io/projects/piecefirstchess/) | [repo](https://github.com/eputnam77/PieceFirstChess) |
 
 ## Discoverability notes
 
 Each page carries a `<title>`, a `meta description`, a canonical URL, Open Graph tags,
-and JSON-LD structured data. The hub declares a `Person` plus an `ItemList` of all seven
+and JSON-LD structured data. The hub declares a `Person` plus an `ItemList` of all eight
 projects; each project page declares a `SoftwareApplication`, a `BreadcrumbList`, and —
 where it answers real questions — a `FAQPage`.
 
