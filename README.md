@@ -1,6 +1,6 @@
 # eputnam77.github.io
 
-Source for <https://eputnam77.github.io/> — a portfolio hub for six open-source
+Source for <https://eputnam77.github.io/> — a portfolio hub for seven open-source
 projects covering document review and approval workflows, federal writing-standards
 validation, authoring tooling, and public-data dashboards.
 
@@ -15,7 +15,7 @@ index.html                              Hub: bio + project index
 assets/site.css                          Shared stylesheet
 projects/<slug>/index.html               One landing page per project
 robots.txt                               Crawl rules (search + AI agents)
-sitemap.xml                              All seven URLs
+sitemap.xml                              All eight URLs
 llms.txt                                 Plain-text digest for AI agents
 .nojekyll                                Serve files as-is, skip Jekyll
 ```
@@ -30,11 +30,12 @@ llms.txt                                 Plain-text digest for AI agents
 | DocEditorPlayground | [/projects/doceditorplayground/](https://eputnam77.github.io/projects/doceditorplayground/) | [repo](https://github.com/eputnam77/DocEditorPlayground) |
 | TopStateHeatmap | [/projects/topstateheatmap/](https://eputnam77.github.io/projects/topstateheatmap/) | [repo](https://github.com/eputnam77/TopStateHeatmap) |
 | SellingPriceEstimator | [/projects/sellingpriceestimator/](https://eputnam77.github.io/projects/sellingpriceestimator/) | [repo](https://github.com/eputnam77/SellingPriceEstimator) |
+| GoYomi | [/projects/goyomi/](https://eputnam77.github.io/projects/goyomi/) | [repo](https://github.com/eputnam77/GoYomi) |
 
 ## Discoverability notes
 
 Each page carries a `<title>`, a `meta description`, a canonical URL, Open Graph tags,
-and JSON-LD structured data. The hub declares a `Person` plus an `ItemList` of all six
+and JSON-LD structured data. The hub declares a `Person` plus an `ItemList` of all seven
 projects; each project page declares a `SoftwareApplication`, a `BreadcrumbList`, and —
 where it answers real questions — a `FAQPage`.
 
