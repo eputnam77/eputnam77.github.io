@@ -30,7 +30,7 @@ llms.txt                                 Plain-text digest for AI agents
 | DocEditorPlayground | [/projects/doceditorplayground/](https://eputnam77.github.io/projects/doceditorplayground/) | [repo](https://github.com/eputnam77/DocEditorPlayground) |
 | TopStateHeatmap | [/projects/topstateheatmap/](https://eputnam77.github.io/projects/topstateheatmap/) | [repo](https://github.com/eputnam77/TopStateHeatmap) |
 | SellingPriceEstimator | [/projects/sellingpriceestimator/](https://eputnam77.github.io/projects/sellingpriceestimator/) | [repo](https://github.com/eputnam77/SellingPriceEstimator) |
-| GoYomi | [/projects/goyomi/](https://eputnam77.github.io/projects/goyomi/) | [repo](https://github.com/eputnam77/GoYomi) |
+| StoneFirst Go | [/projects/stonefirstgo/](https://eputnam77.github.io/projects/stonefirstgo/) | [repo](https://github.com/eputnam77/StoneFirstGo) |
 | PieceFirst Chess | [/projects/piecefirstchess/](https://eputnam77.github.io/projects/piecefirstchess/) | [repo](https://github.com/eputnam77/PieceFirstChess) |
 | PieceFirst Checkers | [/projects/piecefirstcheckers/](https://eputnam77.github.io/projects/piecefirstcheckers/) | [repo](https://github.com/eputnam77/PieceFirstCheckers) |
 | TileFirst Mahjong | [/projects/tilefirstmahjong/](https://eputnam77.github.io/projects/tilefirstmahjong/) | [repo](https://github.com/eputnam77/TileFirstMahjong) |
