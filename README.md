@@ -1,6 +1,6 @@
 # eputnam77.github.io
 
-Source for <https://eputnam77.github.io/> — a portfolio hub for eight open-source
+Source for <https://eputnam77.github.io/> — a portfolio hub for nine open-source
 projects covering document review and approval workflows, federal writing-standards
 validation, authoring tooling, and public-data dashboards.
 
@@ -32,11 +32,12 @@ llms.txt                                 Plain-text digest for AI agents
 | SellingPriceEstimator | [/projects/sellingpriceestimator/](https://eputnam77.github.io/projects/sellingpriceestimator/) | [repo](https://github.com/eputnam77/SellingPriceEstimator) |
 | GoYomi | [/projects/goyomi/](https://eputnam77.github.io/projects/goyomi/) | [repo](https://github.com/eputnam77/GoYomi) |
 | PieceFirst Chess | [/projects/piecefirstchess/](https://eputnam77.github.io/projects/piecefirstchess/) | [repo](https://github.com/eputnam77/PieceFirstChess) |
+| PieceFirst Checkers | [/projects/piecefirstcheckers/](https://eputnam77.github.io/projects/piecefirstcheckers/) | [repo](https://github.com/eputnam77/PieceFirstCheckers) |
 
 ## Discoverability notes
 
 Each page carries a `<title>`, a `meta description`, a canonical URL, Open Graph tags,
-and JSON-LD structured data. The hub declares a `Person` plus an `ItemList` of all eight
+and JSON-LD structured data. The hub declares a `Person` plus an `ItemList` of all nine
 projects; each project page declares a `SoftwareApplication`, a `BreadcrumbList`, and —
 where it answers real questions — a `FAQPage`.
 

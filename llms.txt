@@ -2,7 +2,7 @@
 
 > Eric Putnam is a technical writer who builds open-source software for technical and
 > regulated documentation: document review and approval workflows, federal
-> writing-standards validation, authoring tooling, and public-data dashboards. All eight
+> writing-standards validation, authoring tooling, and public-data dashboards. All nine
 > projects are public, free, and self-hosted — there is no paid tier or cloud service.
 > Canonical source for every project is GitHub at https://github.com/eputnam77.
 
@@ -30,6 +30,7 @@ Site: https://eputnam77.github.io/
 
 - [GoYomi](https://eputnam77.github.io/projects/goyomi/): Browser game for learning 9×9 Go through full games against nine AI levels that use a KataGo network on the player's own device. A coach asks questions before each move, challenges serious mistakes without giving the answer, grades and explains every move, and remembers what to work on. A modified version of GoYomi by Frank Force (https://github.com/KilledByAPixel/GoYomi). JavaScript, GPL-3.0. Play: https://eputnam77.github.io/GoYomi/. Repository: https://github.com/eputnam77/GoYomi
 - [PieceFirst Chess](https://eputnam77.github.io/projects/piecefirstchess/): Browser game for playing full chess games against Stockfish 18 or a simpler built-in engine. A coach asks one to three questions before each move, challenges serious mistakes before they are played, says why each move was good or bad, and remembers what to work on. Runs entirely in the browser with no account. Began as a fork of Chess King by Shudipto Trafder (https://github.com/Iamsdt/chess). JavaScript, MIT license; includes Stockfish, which is GPL-3.0. Play: https://eputnam77.github.io/PieceFirstChess/. Repository: https://github.com/eputnam77/PieceFirstChess
+- [PieceFirst Checkers](https://eputnam77.github.io/projects/piecefirstcheckers/): Browser game for learning American checkers through full games against eight AI levels that use Marcher Engine (https://github.com/Stermere/Checkers-Engine), a neural-network engine compiled to WebAssembly. A coach asks questions before the move, challenges serious mistakes without giving the answer, offers clues, grades and explains every move, and remembers what to work on. Coach adapted from GoYomi by Frank Force. JavaScript, GPL-3.0. Play: https://eputnam77.github.io/PieceFirstCheckers/. Repository: https://github.com/eputnam77/PieceFirstCheckers
 
 ## Choosing between the two review tools
 
