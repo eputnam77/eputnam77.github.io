@@ -35,7 +35,7 @@ Site: https://eputnam77.github.io/
 
 - [FullHouse](https://eputnam77.github.io/projects/fullhouse/) (EP-009): Household inventory app that keeps its data in the household's own Google Sheet. Tracks pantry, fridge, freezer, and supplies by location and expiration date, fills a shopping list when items run low, shows what to use soon, and can undo the last stock change. Phone-friendly web dashboard. JavaScript and Google Apps Script. In development.
 
-- [Third Wind](https://eputnam77.github.io/projects/thirdwind/) (EP-008): 12-week strength, endurance, and mobility program of 84 different sessions, about 30 minutes a day. An offline desktop coach times sets and rests, runs a tempo metronome, shows how to do each movement, logs sets, and sets the next weights from that log. Also prints as cards and a program book. Runs on Windows and Raspberry Pi 5. Python and PySide6. Not medical advice. In personal use.
+- [Third Wind](https://eputnam77.github.io/projects/thirdwind/) (EP-008): 12-week strength, endurance, and mobility program of 84 different sessions, about 30 minutes a day. An offline desktop coach times sets and rests, runs a tempo metronome, shows how to do each movement, logs sets, and sets the next weights from that log. Also prints as cards and a program book. The program is based on published sports science research and current guidelines; the page lists key sources. Runs on Windows and Raspberry Pi 5. Python and PySide6. Not medical advice. In personal use.
 
 ## Data tools
 
