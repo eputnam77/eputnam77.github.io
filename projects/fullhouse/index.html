@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>FullHouse — Household Inventory in Google Sheets</title>
+<meta name="description" content="A household inventory app that keeps its data in Google Sheets. Track what you have, where it is, what to use soon, and what to buy, from a phone-friendly dashboard.">
+<link rel="canonical" href="https://eputnam77.github.io/projects/fullhouse/">
+<meta name="author" content="Eric Putnam">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Eric Putnam">
+<meta property="og:title" content="FullHouse — Household Inventory in Google Sheets">
+<meta property="og:description" content="A household inventory app that keeps its data in Google Sheets. Track what you have, where it is, what to use soon, and what to buy, from a phone-friendly dashboard.">
+<meta property="og:url" content="https://eputnam77.github.io/projects/fullhouse/">
+<meta property="og:image" content="https://eputnam77.github.io/assets/img/fullhouse-1.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FAF8F3'/%3E%3Cpath d='M7 9h18M7 15h18M7 21h11' stroke='%2317130F' stroke-width='2'/%3E%3Cpath d='M20 24l9-9' stroke='%23BE3A21' stroke-width='2.5'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Public+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "EP-009",
+      "@id": "https://eputnam77.github.io/projects/fullhouse/#software",
+      "name": "FullHouse",
+      "url": "https://eputnam77.github.io/projects/fullhouse/",
+      "description": "A household inventory app that keeps its data in Google Sheets. Track what you have, where it is, what to use soon, and what to buy, from a phone-friendly dashboard.",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Web browser",
+      "programmingLanguage": [
+        "JavaScript"
+      ],
+      "author": {
+        "@id": "https://eputnam77.github.io/#person"
+      },
+      "featureList": [
+        "Stock tracked by location and expiration date",
+        "Shopping list that fills itself when items run low",
+        "Use-soon view for items near their date",
+        "Undo for the last stock change",
+        "Data stored in the household's own Google Sheet"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Projects",
+          "item": "https://eputnam77.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "FullHouse",
+          "item": "https://eputnam77.github.io/projects/fullhouse/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="shell">
+  <header class="masthead">
+    <a class="masthead__id" href="/"><b>Eric Putnam</b></a>
+    <nav aria-label="Primary">
+      <a href="/">&larr; All projects</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="band band--open" aria-labelledby="title">
+      <div class="spread">
+        <p class="margin-note rise" data-d="1">EP-009<br>Home &amp; Health<br>Google Sheets<br>In development</p>
+        <div>
+          <h1 class="display rise" id="title" data-d="1">FullHouse</h1>
+          <div class="changebar rise" data-d="2">
+            <p class="lede">
+              Know what you have, where it is, what to use soon, and what to <em style="font-style:italic;color:var(--mark)">buy.</em>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="shot-title">
+      <div class="spread">
+        <p class="margin-note">&sect;&thinsp;01<br>On a phone</p>
+        <div>
+          <h2 class="section-title" id="shot-title">What it looks like</h2>
+          <div class="shots shots--2">
+            <figure class="shot">
+              <img src="/assets/img/fullhouse-1.png" alt="FullHouse inventory list on a phone, showing sample items with their quantity, location, and stock status." loading="lazy" width="390" height="844">
+              <figcaption>The inventory, with sample items.</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="/assets/img/fullhouse-2.png" alt="FullHouse shopping list on a phone, showing sample items that need restocking." loading="lazy" width="390" height="844">
+              <figcaption>The shopping list, with sample items.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="what-title">
+      <div class="spread">
+        <p class="margin-note">&sect;&thinsp;02<br>Overview</p>
+        <div>
+          <h2 class="section-title" id="what-title">Four questions, one place</h2>
+          <div class="prose">
+            <p>
+              Most homes have forgotten food at the back of the freezer and three bottles of something they only needed one of. FullHouse covers the pantry, fridge, freezer, and household supplies, so you can check before you shop.
+            </p>
+            <p>
+              The data stays in a Google Sheet the household owns. The dashboard is a single web page for everyday use, on a phone or a computer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="caps-title">
+      <div class="spread">
+        <p class="margin-note">&sect;&thinsp;03<br>Features</p>
+        <div>
+          <h2 class="section-title" id="caps-title">What it does</h2>
+          <ul class="caps" style="margin-top: 2rem;">
+            <li>
+              <h3>Track</h3>
+              <p>Record items by location, with an optional expiration date for each batch.</p>
+            </li>
+            <li>
+              <h3>Update quickly</h3>
+              <p>Use, add, move, or set a count. The app suggests using the earliest-dated stock first.</p>
+            </li>
+            <li>
+              <h3>Shop</h3>
+              <p>Items join the shopping list when they reach the minimum you set. You can add one-off items too.</p>
+            </li>
+            <li>
+              <h3>Use soon</h3>
+              <p>See what is past its date or close to it. Nothing is removed automatically.</p>
+            </li>
+            <li>
+              <h3>Undo</h3>
+              <p>Reverse the last stock change, and see recent activity.</p>
+            </li>
+            <li>
+              <h3>Back up</h3>
+              <p>Turn on a weekly copy of the Sheet. The newest eight are kept.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="trust-title">
+      <div class="spread">
+        <p class="margin-note">&sect;&thinsp;04<br>Reliability</p>
+        <div>
+          <h2 class="section-title" id="trust-title">Counts you can trust</h2>
+          <div class="prose">
+            <p>
+              A wrong count is worse than no count. Changes are made one at a time, so two people updating at once can&rsquo;t overwrite each other&rsquo;s stock. A repeated tap or a retry after a lost connection is applied only once, and a save that fails partway is rolled back.
+            </p>
+            <p>
+              By default, access follows the Sheet: only people you share it with can use the dashboard.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="spec-title">
+      <div class="spread">
+        <p class="margin-note">&sect;&thinsp;05<br>Details</p>
+        <div>
+          <h2 class="section-title" id="spec-title">Details</h2>
+          <div class="table-scroll">
+            <table class="spec-table">
+              <tbody>
+                <tr><th scope="row">Catalog ID</th><td>EP-009</td></tr>
+                <tr><th scope="row">Type</th><td>Household inventory web app</td></tr>
+                <tr><th scope="row">Works on</th><td>Phone and desktop browsers</td></tr>
+                <tr><th scope="row">Needs</th><td>A Google account and an internet connection</td></tr>
+                <tr><th scope="row">Data</th><td>Stored in your own Google Sheet</td></tr>
+                <tr><th scope="row">Built with</th><td>JavaScript and Google Apps Script</td></tr>
+                <tr><th scope="row">Status</th><td>In development</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <span><a href="/">&larr; All projects</a></span>
+    <span>&copy; 2026 Eric Putnam</span>
+  </footer>
+</div>
+
+</body>
+</html>

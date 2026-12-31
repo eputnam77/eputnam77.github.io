@@ -276,7 +276,8 @@ p { max-width: var(--measure); }
 .entry__num {
   font-family: var(--serif);
   font-style: italic;
-  font-size: clamp(1.6rem, 3.2vw, 2.5rem);
+  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+  white-space: nowrap;
   line-height: 1;
   color: var(--ink-42);
   transition: color 0.3s var(--ease);
@@ -343,6 +344,7 @@ p { max-width: var(--measure); }
   border: 1px solid var(--ink-16);
   padding: 0.28rem 0.5rem;
 }
+.tag--kind { color: var(--paper); background: var(--ink-80); border-color: transparent; }
 .tag--live { color: var(--mark); border-color: var(--mark-line); }
 .tag--live::before { content: "\25CF\0020"; font-size: 8px; vertical-align: 1px; }
 

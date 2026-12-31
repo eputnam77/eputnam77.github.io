@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Eric Putnam — Open-Source Document Review and Federal Writing Tools</title>
-<meta name="description" content="Eric Putnam builds open-source software for technical and regulated documentation: self-hosted document review and approval workflows, a federal writing-standards validator for Word documents, an authoring-editor comparison harness, and public-data dashboards.">
+<title>Eric Putnam — Documentation Tools, Games, and Other Software</title>
+<meta name="description" content="Software by Eric Putnam: document review and federal writing-standards tools, browser games that coach you through chess, Go, checkers, and American mahjong, a driver-training mod for BeamNG.drive, and public-data dashboards.">
 <link rel="canonical" href="https://eputnam77.github.io/">
 
 <meta name="author" content="Eric Putnam">
@@ -13,8 +13,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eric Putnam">
-<meta property="og:title" content="Eric Putnam — Open-Source Document Review and Federal Writing Tools">
-<meta property="og:description" content="Open-source software for technical and regulated documentation: document review and approval workflows, federal writing-standards validation, and authoring tooling.">
+<meta property="og:title" content="Eric Putnam — Documentation Tools, Games, and Other Software">
+<meta property="og:description" content="Software that checks the work and tells you why: documentation tools, games, and data tools.">
 <meta property="og:url" content="https://eputnam77.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -35,7 +35,7 @@
       "name": "Eric Putnam",
       "url": "https://eputnam77.github.io/",
       "jobTitle": "Technical Writer and Open-Source Developer",
-      "description": "Technical writer who builds open-source software for reviewing, approving, and quality-checking technical and regulated documents.",
+      "description": "Technical writer who builds documentation tools, coaching games, home and health apps, and data tools.",
       "knowsAbout": [
         "Technical writing",
         "Document review and approval workflows",
@@ -43,7 +43,9 @@
         "Plain language",
         "Document accessibility",
         "Regulatory documentation",
-        "Documentation tooling"
+        "Documentation tooling",
+        "Browser games",
+        "Game-based learning"
       ],
       "sameAs": [
         "https://github.com/eputnam77",
@@ -54,22 +56,28 @@
       "@type": "WebSite",
       "@id": "https://eputnam77.github.io/#website",
       "url": "https://eputnam77.github.io/",
-      "name": "Eric Putnam — Open-Source Documentation Tools",
-      "description": "A directory of open-source projects for document review, approval workflows, and federal writing standards.",
+      "name": "Eric Putnam",
+      "description": "A directory of Eric Putnam's software projects: documentation tools, games, home and health apps, and data tools.",
       "inLanguage": "en",
-      "author": { "@id": "https://eputnam77.github.io/#person" },
-      "publisher": { "@id": "https://eputnam77.github.io/#person" }
+      "author": {
+        "@id": "https://eputnam77.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://eputnam77.github.io/#person"
+      }
     },
     {
       "@type": "CollectionPage",
       "@id": "https://eputnam77.github.io/#collection",
       "url": "https://eputnam77.github.io/",
-      "name": "Open-source projects by Eric Putnam",
-      "isPartOf": { "@id": "https://eputnam77.github.io/#website" },
+      "name": "Projects by Eric Putnam",
+      "isPartOf": {
+        "@id": "https://eputnam77.github.io/#website"
+      },
       "mainEntity": {
         "@type": "ItemList",
-        "name": "Open-source documentation and data tools",
-        "numberOfItems": 10,
+        "name": "Documentation tools, games, home and health apps, and data tools",
+        "numberOfItems": 13,
         "itemListOrder": "https://schema.org/ItemListUnordered",
         "itemListElement": [
           {
@@ -78,6 +86,7 @@
             "item": {
               "@type": "SoftwareApplication",
               "name": "DocReview360",
+              "identifier": "EP-003",
               "url": "https://eputnam77.github.io/projects/docreview360/",
               "description": "Self-hosted document review, approval, and audit workflow software for technical and regulated documents.",
               "applicationCategory": "BusinessApplication",
@@ -85,8 +94,14 @@
               "programmingLanguage": "Python",
               "license": "https://opensource.org/licenses/MIT",
               "codeRepository": "https://github.com/eputnam77/DocReview360",
-              "author": { "@id": "https://eputnam77.github.io/#person" },
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
             }
           },
           {
@@ -95,6 +110,7 @@
             "item": {
               "@type": "SoftwareApplication",
               "name": "FedStyleValidator",
+              "identifier": "EP-001",
               "alternateName": "Federal Style Validator",
               "url": "https://eputnam77.github.io/projects/fedstylevalidator/",
               "description": "Checks Word documents against federal writing, formatting, accessibility, and terminology rules.",
@@ -102,8 +118,14 @@
               "operatingSystem": "Linux, macOS, Windows",
               "programmingLanguage": "Python",
               "codeRepository": "https://github.com/eputnam77/FedStyleValidator",
-              "author": { "@id": "https://eputnam77.github.io/#person" },
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
             }
           },
           {
@@ -111,15 +133,22 @@
             "position": 3,
             "item": {
               "@type": "SoftwareApplication",
-              "name": "SimpleDocReview",
-              "url": "https://eputnam77.github.io/projects/simpledocreview/",
-              "description": "Lightweight, local-first document review and approval tool for DOCX, Markdown, and text files. Requires only Python.",
-              "applicationCategory": "BusinessApplication",
-              "operatingSystem": "Linux, macOS, Windows",
-              "programmingLanguage": "Python",
-              "codeRepository": "https://github.com/eputnam77/SimpleDocReview",
-              "author": { "@id": "https://eputnam77.github.io/#person" },
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              "name": "Putnam Racing Academy",
+              "identifier": "EP-010",
+              "url": "https://eputnam77.github.io/projects/putnamracingacademy/",
+              "description": "A driver-training mod for BeamNG.drive, in development. A step-by-step curriculum of 45 drills with medals based on measured data and a coach that says what to try next.",
+              "applicationCategory": "GameApplication",
+              "operatingSystem": "Windows",
+              "softwareRequirements": "BeamNG.drive 0.41",
+              "programmingLanguage": [
+                "Lua",
+                "JavaScript",
+                "Python"
+              ],
+              "creativeWorkStatus": "In development",
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              }
             }
           },
           {
@@ -127,15 +156,22 @@
             "position": 4,
             "item": {
               "@type": "SoftwareApplication",
-              "name": "DocEditorPlayground",
-              "url": "https://eputnam77.github.io/projects/doceditorplayground/",
-              "description": "Compares six open-source authoring editors — TipTap, Toast UI Editor, Editor.js, Slate, Lexical, and CKEditor 5 — in one consistent full-page UI.",
-              "applicationCategory": "DeveloperApplication",
-              "programmingLanguage": "TypeScript",
-              "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-              "codeRepository": "https://github.com/eputnam77/DocEditorPlayground",
-              "author": { "@id": "https://eputnam77.github.io/#person" },
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              "name": "PieceFirst Chess",
+              "identifier": "EP-007",
+              "url": "https://eputnam77.github.io/projects/piecefirstchess/",
+              "description": "Play full chess games in the browser with a coach that asks questions before each move, challenges serious mistakes, and explains why each move was good or bad. Free, with no account.",
+              "applicationCategory": "GameApplication",
+              "programmingLanguage": "JavaScript",
+              "license": "https://opensource.org/licenses/MIT",
+              "codeRepository": "https://github.com/eputnam77/PieceFirstChess",
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
             }
           },
           {
@@ -143,14 +179,18 @@
             "position": 5,
             "item": {
               "@type": "SoftwareApplication",
-              "name": "TopStateHeatmap",
-              "url": "https://eputnam77.github.io/projects/topstateheatmap/",
-              "description": "Local Python dashboard ranking the 50 U.S. states by habitability, cost of living, living standard, income, education, and healthcare using public federal data.",
-              "applicationCategory": "BrowserApplication",
-              "programmingLanguage": "Python",
-              "codeRepository": "https://github.com/eputnam77/TopStateHeatmap",
-              "author": { "@id": "https://eputnam77.github.io/#person" },
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              "name": "FullHouse",
+              "identifier": "EP-009",
+              "url": "https://eputnam77.github.io/projects/fullhouse/",
+              "description": "A household inventory app that keeps its data in Google Sheets. Track what you have, where it is, what to use soon, and what to buy, from a phone-friendly dashboard.",
+              "applicationCategory": "LifestyleApplication",
+              "operatingSystem": "Web browser",
+              "programmingLanguage": [
+                "JavaScript"
+              ],
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              }
             }
           },
           {
@@ -158,15 +198,18 @@
             "position": 6,
             "item": {
               "@type": "SoftwareApplication",
-              "name": "SellingPriceEstimator",
-              "url": "https://eputnam77.github.io/projects/sellingpriceestimator/",
-              "description": "Estimates optimal selling prices for used items from category depreciation models, condition, market comparisons, and sale urgency.",
-              "applicationCategory": "FinanceApplication",
-              "programmingLanguage": "Python",
-              "license": "https://opensource.org/licenses/MIT",
-              "codeRepository": "https://github.com/eputnam77/SellingPriceEstimator",
-              "author": { "@id": "https://eputnam77.github.io/#person" },
-              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              "name": "Third Wind",
+              "identifier": "EP-008",
+              "url": "https://eputnam77.github.io/projects/thirdwind/",
+              "description": "A 12-week strength, endurance, and mobility program of 84 sessions, about 30 minutes a day, with an offline desktop coach that times every set and a printable program book.",
+              "applicationCategory": "HealthApplication",
+              "operatingSystem": "Windows, Raspberry Pi OS",
+              "programmingLanguage": [
+                "Python"
+              ],
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              }
             }
           },
           {
@@ -174,7 +217,31 @@
             "position": 7,
             "item": {
               "@type": "SoftwareApplication",
+              "name": "TileFirst Mahjong",
+              "identifier": "EP-013",
+              "url": "https://eputnam77.github.io/projects/tilefirstmahjong/",
+              "description": "Play full games of American mahjong in the browser against three AI players, with a coach that asks questions before you move, challenges serious mistakes, and explains every decision. Uses its own practice card. Free, with no account.",
+              "applicationCategory": "GameApplication",
+              "programmingLanguage": "JavaScript",
+              "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+              "codeRepository": "https://github.com/eputnam77/TileFirstMahjong",
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareApplication",
               "name": "StoneFirst Go",
+              "identifier": "EP-011",
               "url": "https://eputnam77.github.io/projects/stonefirstgo/",
               "description": "Play full 9×9 Go games in the browser against a KataGo-powered AI, with a coach that asks questions before each move, challenges mistakes, and explains every grade. A modified version of Frank Force's GoYomi.",
               "applicationCategory": "GameApplication",
@@ -197,32 +264,11 @@
           },
           {
             "@type": "ListItem",
-            "position": 8,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "PieceFirst Chess",
-              "url": "https://eputnam77.github.io/projects/piecefirstchess/",
-              "description": "Play full chess games in the browser with a coach that asks questions before each move, challenges serious mistakes, and explains why each move was good or bad. Free, with no account.",
-              "applicationCategory": "GameApplication",
-              "programmingLanguage": "JavaScript",
-              "license": "https://opensource.org/licenses/MIT",
-              "codeRepository": "https://github.com/eputnam77/PieceFirstChess",
-              "author": {
-                "@id": "https://eputnam77.github.io/#person"
-              },
-              "offers": {
-                "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "USD"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
             "position": 9,
             "item": {
               "@type": "SoftwareApplication",
               "name": "PieceFirst Checkers",
+              "identifier": "EP-012",
               "url": "https://eputnam77.github.io/projects/piecefirstcheckers/",
               "description": "Play full games of checkers in the browser against a neural-network AI, with a coach that asks questions before you move, challenges serious mistakes, and explains every move. Free, with no account.",
               "applicationCategory": "GameApplication",
@@ -244,13 +290,82 @@
             "position": 10,
             "item": {
               "@type": "SoftwareApplication",
-              "name": "TileFirst Mahjong",
-              "url": "https://eputnam77.github.io/projects/tilefirstmahjong/",
-              "description": "Play full games of American mahjong in the browser against three AI players, with a coach that asks questions before you move, challenges serious mistakes, and explains every decision. Uses its own practice card. Free, with no account.",
-              "applicationCategory": "GameApplication",
-              "programmingLanguage": "JavaScript",
+              "name": "DocEditorPlayground",
+              "identifier": "EP-004",
+              "url": "https://eputnam77.github.io/projects/doceditorplayground/",
+              "description": "Compares six open-source authoring editors — TipTap, Toast UI Editor, Editor.js, Slate, Lexical, and CKEditor 5 — in one consistent full-page UI.",
+              "applicationCategory": "DeveloperApplication",
+              "programmingLanguage": "TypeScript",
               "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-              "codeRepository": "https://github.com/eputnam77/TileFirstMahjong",
+              "codeRepository": "https://github.com/eputnam77/DocEditorPlayground",
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "SellingPriceEstimator",
+              "identifier": "EP-002",
+              "url": "https://eputnam77.github.io/projects/sellingpriceestimator/",
+              "description": "Estimates optimal selling prices for used items from category depreciation models, condition, market comparisons, and sale urgency.",
+              "applicationCategory": "FinanceApplication",
+              "programmingLanguage": "Python",
+              "license": "https://opensource.org/licenses/MIT",
+              "codeRepository": "https://github.com/eputnam77/SellingPriceEstimator",
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "SimpleDocReview",
+              "identifier": "EP-005",
+              "url": "https://eputnam77.github.io/projects/simpledocreview/",
+              "description": "Lightweight, local-first document review and approval tool for DOCX, Markdown, and text files. Requires only Python.",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Linux, macOS, Windows",
+              "programmingLanguage": "Python",
+              "codeRepository": "https://github.com/eputnam77/SimpleDocReview",
+              "author": {
+                "@id": "https://eputnam77.github.io/#person"
+              },
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "TopStateHeatmap",
+              "identifier": "EP-006",
+              "url": "https://eputnam77.github.io/projects/topstateheatmap/",
+              "description": "Local Python dashboard ranking the 50 U.S. states by habitability, cost of living, living standard, income, education, and healthcare using public federal data.",
+              "applicationCategory": "BrowserApplication",
+              "programmingLanguage": "Python",
+              "codeRepository": "https://github.com/eputnam77/TopStateHeatmap",
               "author": {
                 "@id": "https://eputnam77.github.io/#person"
               },
@@ -287,19 +402,20 @@
     <!-- ============ Hero ============ -->
     <section class="band band--open" aria-labelledby="hero-title">
       <div class="spread">
-        <p class="margin-note rise" data-d="1">Open source<br>Documentation<br>tooling</p>
+        <p class="margin-note rise" data-d="1">Documentation<br>Games<br>Home &amp; health<br>Data</p>
         <div>
           <h1 class="display rise" id="hero-title" data-d="1">
-            Software for the documents<br>that <em>have to be right.</em>
+            Software that checks the work<br>and <em>tells you why.</em>
           </h1>
           <div class="changebar rise" data-d="2">
             <p class="lede">
-              I build open-source tools for the unglamorous half of technical writing:
-              reviewing documents, approving them, and holding them to a published standard.
+              Some of these check documents against a standard. Some coach you through a
+              chess game or a braking drill. Most are open source, and you can try several
+              in your browser.
             </p>
           </div>
           <ul class="actions rise" data-d="3">
-            <li><a class="btn btn--mark" href="#projects">Browse ten projects <span class="btn__arrow">&rarr;</span></a></li>
+            <li><a class="btn btn--mark" href="#projects">Browse the projects <span class="btn__arrow">&rarr;</span></a></li>
             <li><a class="btn" href="https://github.com/eputnam77" rel="noopener">GitHub profile</a></li>
           </ul>
         </div>
@@ -313,8 +429,8 @@
         <div>
           <h2 class="section-title" id="projects-title">Projects</h2>
           <p class="prose" style="color: var(--ink-60); margin-bottom: 2.4rem;">
-            Ten public repositories. Each has a page here describing what it does, who it
-            is for, and how to run it &mdash; then links to the source.
+            Each project has a page describing what it does, who it is for, and how to
+            use it, with a link to the source where it is public.
           </p>
         </div>
       </div>
@@ -323,7 +439,7 @@
 
         <li class="entry">
           <a class="entry__link" href="/projects/docreview360/">
-            <span class="entry__num" aria-hidden="true">01</span>
+            <span class="entry__num">EP-003</span>
             <span>
               <span class="entry__name">DocReview360</span>
               <span class="entry__what" style="display:block;">
@@ -332,6 +448,7 @@
                 review, approval, and publication with a hash-chained audit trail.
               </span>
               <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Documentation</span>
                 <span class="tag" role="listitem">Python</span>
                 <span class="tag" role="listitem">MIT</span>
                 <span class="tag" role="listitem">PyPI</span>
@@ -348,7 +465,7 @@
 
         <li class="entry">
           <a class="entry__link" href="/projects/fedstylevalidator/">
-            <span class="entry__num" aria-hidden="true">02</span>
+            <span class="entry__num">EP-001</span>
             <span>
               <span class="entry__name">FedStyleValidator</span>
               <span class="entry__what" style="display:block;">
@@ -357,6 +474,7 @@
                 language, and accessibility checks.
               </span>
               <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Documentation</span>
                 <span class="tag" role="listitem">Python</span>
                 <span class="tag" role="listitem">PyPI</span>
                 <span class="tag tag--live" role="listitem">Live demo</span>
@@ -367,20 +485,138 @@
         </li>
 
         <li class="entry">
-          <a class="entry__link" href="/projects/simpledocreview/">
-            <span class="entry__num" aria-hidden="true">03</span>
+          <a class="entry__link" href="/projects/putnamracingacademy/">
+            <span class="entry__num">EP-010</span>
             <span>
-              <span class="entry__name">SimpleDocReview</span>
+              <span class="entry__name">Putnam Racing Academy</span>
               <span class="entry__what" style="display:block;">
-                A local-first review and approval tool for DOCX, Markdown, and text files.
-                No database server, no cloud account, no third-party Python packages &mdash;
-                it runs on your machine and keeps documents there.
+                A mod for BeamNG.drive that teaches real driving skills through 45 drills on
+                dirt, gravel, pavement, and snow, with medals based on measured data and a
+                coach that says what to try next.
               </span>
               <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Game</span>
+                <span class="tag" role="listitem">BeamNG.drive mod</span>
+                <span class="tag" role="listitem">Lua</span>
+                <span class="tag" role="listitem">In development</span>
+              </span>
+            </span>
+            <span class="entry__go">Read &rarr;</span>
+          </a>
+        </li>
+
+        <li class="entry">
+          <a class="entry__link" href="/projects/piecefirstchess/">
+            <span class="entry__num">EP-007</span>
+            <span>
+              <span class="entry__name">PieceFirst Chess</span>
+              <span class="entry__what" style="display:block;">
+                Play full chess games in the browser with a coach that asks what you see before
+                each move, challenges serious mistakes, and explains why each move was good or bad.
+              </span>
+              <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Game</span>
+                <span class="tag" role="listitem">JavaScript</span>
+                <span class="tag" role="listitem">MIT</span>
+                <span class="tag tag--live" role="listitem">Play online</span>
+              </span>
+            </span>
+            <span class="entry__go">Read &rarr;</span>
+          </a>
+        </li>
+
+        <li class="entry">
+          <a class="entry__link" href="/projects/fullhouse/">
+            <span class="entry__num">EP-009</span>
+            <span>
+              <span class="entry__name">FullHouse</span>
+              <span class="entry__what" style="display:block;">
+                A household inventory app that keeps its data in Google Sheets. Track what you have, where it is, what to use soon, and what to buy, from a phone-friendly dashboard.
+              </span>
+              <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Home &amp; Health</span>
+                <span class="tag" role="listitem">JavaScript</span>
+                <span class="tag" role="listitem">Google Sheets</span>
+                <span class="tag" role="listitem">In development</span>
+              </span>
+            </span>
+            <span class="entry__go">Read &rarr;</span>
+          </a>
+        </li>
+
+        <li class="entry">
+          <a class="entry__link" href="/projects/thirdwind/">
+            <span class="entry__num">EP-008</span>
+            <span>
+              <span class="entry__name">Third Wind</span>
+              <span class="entry__what" style="display:block;">
+                A 12-week strength, endurance, and mobility program of 84 sessions, about 30 minutes a day, with an offline desktop coach that times every set and a printable program book.
+              </span>
+              <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Home &amp; Health</span>
                 <span class="tag" role="listitem">Python</span>
-                <span class="tag" role="listitem">Zero dependencies</span>
-                <span class="tag" role="listitem">Local-first</span>
-                <span class="tag tag--live" role="listitem">Live demo</span>
+                <span class="tag" role="listitem">Offline</span>
+                <span class="tag" role="listitem">Raspberry Pi</span>
+                <span class="tag" role="listitem">In personal use</span>
+              </span>
+            </span>
+            <span class="entry__go">Read &rarr;</span>
+          </a>
+        </li>
+
+        <li class="entry">
+          <a class="entry__link" href="/projects/tilefirstmahjong/">
+            <span class="entry__num">EP-013</span>
+            <span>
+              <span class="entry__name">TileFirst Mahjong</span>
+              <span class="entry__what" style="display:block;">
+                Learn American mahjong by playing full games in the browser, with a coach that asks questions before you move, challenges serious mistakes, and explains every decision.
+              </span>
+              <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Game</span>
+                <span class="tag" role="listitem">JavaScript</span>
+                <span class="tag" role="listitem">GPL-3.0</span>
+                <span class="tag tag--live" role="listitem">Play online</span>
+              </span>
+            </span>
+            <span class="entry__go">Read &rarr;</span>
+          </a>
+        </li>
+
+        <li class="entry">
+          <a class="entry__link" href="/projects/stonefirstgo/">
+            <span class="entry__num">EP-011</span>
+            <span>
+              <span class="entry__name">StoneFirst Go</span>
+              <span class="entry__what" style="display:block;">
+                Learn Go by playing full 9&times;9 games in the browser, with a coach that asks
+                questions before each move and explains every grade. A modified version of
+                Frank Force&rsquo;s open-source game.
+              </span>
+              <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Game</span>
+                <span class="tag" role="listitem">JavaScript</span>
+                <span class="tag" role="listitem">GPL-3.0</span>
+                <span class="tag tag--live" role="listitem">Play online</span>
+              </span>
+            </span>
+            <span class="entry__go">Read &rarr;</span>
+          </a>
+        </li>
+
+        <li class="entry">
+          <a class="entry__link" href="/projects/piecefirstcheckers/">
+            <span class="entry__num">EP-012</span>
+            <span>
+              <span class="entry__name">PieceFirst Checkers</span>
+              <span class="entry__what" style="display:block;">
+                Learn checkers by playing full games in the browser, with a coach that asks questions before you move, challenges serious mistakes, and explains every move.
+              </span>
+              <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Game</span>
+                <span class="tag" role="listitem">JavaScript</span>
+                <span class="tag" role="listitem">GPL-3.0</span>
+                <span class="tag tag--live" role="listitem">Play online</span>
               </span>
             </span>
             <span class="entry__go">Read &rarr;</span>
@@ -389,7 +625,7 @@
 
         <li class="entry">
           <a class="entry__link" href="/projects/doceditorplayground/">
-            <span class="entry__num" aria-hidden="true">04</span>
+            <span class="entry__num">EP-004</span>
             <span>
               <span class="entry__name">DocEditorPlayground</span>
               <span class="entry__what" style="display:block;">
@@ -398,6 +634,7 @@
                 evaluate them against the same test flow.
               </span>
               <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Documentation</span>
                 <span class="tag" role="listitem">TypeScript</span>
                 <span class="tag" role="listitem">Next.js</span>
                 <span class="tag" role="listitem">GPL-3.0</span>
@@ -409,32 +646,8 @@
         </li>
 
         <li class="entry">
-          <a class="entry__link" href="/projects/topstateheatmap/">
-            <span class="entry__num" aria-hidden="true">05</span>
-            <span>
-              <span class="entry__name">TopStateHeatmap</span>
-              <span class="entry__what" style="display:block;">
-                Ranks the 50 U.S. states on habitability, cost of living, living standard,
-                income, education, and healthcare, built from Census, BEA, CDC, FEMA, NOAA,
-                and NCES public data.
-              </span>
-              <span class="tags" role="list">
-                <span class="tag" role="listitem">Python</span>
-                <span class="tag" role="listitem">Public data</span>
-                <span class="tag" role="listitem">Dashboard</span>
-                <!-- TODO: uncomment when the TopStateHeatmap Space is public.
-                     Confirm the slug first: huggingface.co/spaces/Hoctar77/topstateheatmap
-                <span class="tag tag--live" role="listitem">Live demo</span>
-                -->
-              </span>
-            </span>
-            <span class="entry__go">Read &rarr;</span>
-          </a>
-        </li>
-
-        <li class="entry">
           <a class="entry__link" href="/projects/sellingpriceestimator/">
-            <span class="entry__num" aria-hidden="true">06</span>
+            <span class="entry__num">EP-002</span>
             <span>
               <span class="entry__name">SellingPriceEstimator</span>
               <span class="entry__what" style="display:block;">
@@ -443,6 +656,7 @@
                 fast you need it gone.
               </span>
               <span class="tags" role="list">
+                <span class="tag tag--kind" role="listitem">Data</span>
                 <span class="tag" role="listitem">Python</span>
                 <span class="tag" role="listitem">MIT</span>
                 <span class="tag" role="listitem">CLI + web</span>
@@ -457,19 +671,21 @@
         </li>
 
         <li class="entry">
-          <a class="entry__link" href="/projects/stonefirstgo/">
-            <span class="entry__num" aria-hidden="true">07</span>
+          <a class="entry__link" href="/projects/simpledocreview/">
+            <span class="entry__num">EP-005</span>
             <span>
-              <span class="entry__name">StoneFirst Go</span>
+              <span class="entry__name">SimpleDocReview</span>
               <span class="entry__what" style="display:block;">
-                Learn Go by playing full 9&times;9 games in the browser, with a coach that asks
-                questions before each move and explains every grade. A modified version of
-                Frank Force&rsquo;s open-source game.
+                A local-first review and approval tool for DOCX, Markdown, and text files.
+                No database server, no cloud account, no third-party Python packages &mdash;
+                it runs on your machine and keeps documents there.
               </span>
               <span class="tags" role="list">
-                <span class="tag" role="listitem">JavaScript</span>
-                <span class="tag" role="listitem">GPL-3.0</span>
-                <span class="tag tag--live" role="listitem">Play online</span>
+                <span class="tag tag--kind" role="listitem">Documentation</span>
+                <span class="tag" role="listitem">Python</span>
+                <span class="tag" role="listitem">Zero dependencies</span>
+                <span class="tag" role="listitem">Local-first</span>
+                <span class="tag tag--live" role="listitem">Live demo</span>
               </span>
             </span>
             <span class="entry__go">Read &rarr;</span>
@@ -477,54 +693,24 @@
         </li>
 
         <li class="entry">
-          <a class="entry__link" href="/projects/piecefirstchess/">
-            <span class="entry__num" aria-hidden="true">08</span>
+          <a class="entry__link" href="/projects/topstateheatmap/">
+            <span class="entry__num">EP-006</span>
             <span>
-              <span class="entry__name">PieceFirst Chess</span>
+              <span class="entry__name">TopStateHeatmap</span>
               <span class="entry__what" style="display:block;">
-                Play full chess games in the browser with a coach that asks what you see before
-                each move, challenges serious mistakes, and explains why each move was good or bad.
+                Ranks the 50 U.S. states on habitability, cost of living, living standard,
+                income, education, and healthcare, built from Census, BEA, CDC, FEMA, NOAA,
+                and NCES public data.
               </span>
               <span class="tags" role="list">
-                <span class="tag" role="listitem">JavaScript</span>
-                <span class="tag" role="listitem">MIT</span>
-                <span class="tag tag--live" role="listitem">Play online</span>
-              </span>
-            </span>
-            <span class="entry__go">Read &rarr;</span>
-          </a>
-        </li>
-
-        <li class="entry">
-          <a class="entry__link" href="/projects/piecefirstcheckers/">
-            <span class="entry__num" aria-hidden="true">09</span>
-            <span>
-              <span class="entry__name">PieceFirst Checkers</span>
-              <span class="entry__what" style="display:block;">
-                Learn checkers by playing full games in the browser, with a coach that asks questions before you move, challenges serious mistakes, and explains every move.
-              </span>
-              <span class="tags" role="list">
-                <span class="tag" role="listitem">JavaScript</span>
-                <span class="tag" role="listitem">GPL-3.0</span>
-                <span class="tag tag--live" role="listitem">Play online</span>
-              </span>
-            </span>
-            <span class="entry__go">Read &rarr;</span>
-          </a>
-        </li>
-
-        <li class="entry">
-          <a class="entry__link" href="/projects/tilefirstmahjong/">
-            <span class="entry__num" aria-hidden="true">10</span>
-            <span>
-              <span class="entry__name">TileFirst Mahjong</span>
-              <span class="entry__what" style="display:block;">
-                Learn American mahjong by playing full games in the browser, with a coach that asks questions before you move, challenges serious mistakes, and explains every decision.
-              </span>
-              <span class="tags" role="list">
-                <span class="tag" role="listitem">JavaScript</span>
-                <span class="tag" role="listitem">GPL-3.0</span>
-                <span class="tag tag--live" role="listitem">Play online</span>
+                <span class="tag tag--kind" role="listitem">Data</span>
+                <span class="tag" role="listitem">Python</span>
+                <span class="tag" role="listitem">Public data</span>
+                <span class="tag" role="listitem">Dashboard</span>
+                <!-- TODO: uncomment when the TopStateHeatmap Space is public.
+                     Confirm the slug first: huggingface.co/spaces/Hoctar77/topstateheatmap
+                <span class="tag tag--live" role="listitem">Live demo</span>
+                -->
               </span>
             </span>
             <span class="entry__go">Read &rarr;</span>
@@ -542,32 +728,32 @@
           <h2 class="section-title" id="themes-title">What connects them</h2>
           <ul class="caps" style="margin-top: 2rem;">
             <li>
-              <h3>Review is a workflow, not a comment box</h3>
+              <h3>Check the work</h3>
               <p>
-                Documents in regulated environments move through defined states with named
-                approvers and a record of who decided what. Three of these projects model
-                that path directly.
+                FedStyleValidator checks a document against published rules. The board game
+                coaches check your moves. Putnam Racing Academy checks your driving against
+                measured targets.
               </p>
             </li>
             <li>
-              <h3>Standards should be machine-checkable</h3>
+              <h3>Tell you why</h3>
               <p>
-                A style guide that only lives in a PDF gets ignored. Encoded as rule packs
-                with severities and machine-readable output, it can run in CI.
+                A score alone doesn&rsquo;t help much. These projects show what was wrong or
+                right and the reason, so the next draft, move, or run can be better.
               </p>
             </li>
             <li>
-              <h3>Local-first by default</h3>
+              <h3>Leave the decision to you</h3>
               <p>
-                Draft documents are often sensitive. Every tool here runs on your own
-                machine or your own infrastructure, with no required cloud service.
+                The review tools record what people decide. The game coaches ask questions and
+                challenge serious mistakes, but the move is still yours.
               </p>
             </li>
             <li>
-              <h3>Pick the right weight</h3>
+              <h3>Run it yourself</h3>
               <p>
-                SimpleDocReview is deliberately small; DocReview360 is deliberately not.
-                Both exist so the choice is explicit rather than a compromise.
+                The documentation and data tools can run on your own computer or server. The
+                board games run in your browser with no account.
               </p>
             </li>
           </ul>
@@ -585,19 +771,18 @@
             <p>
               I am a technical writer. Most of my work sits where documentation meets
               compliance &mdash; the kind of writing that has a review cycle, an approval
-              signature, and a style guide someone will hold you to.
+              signature, and a style guide someone will hold you to. The documentation tools
+              here came out of that work.
             </p>
             <p>
-              The tools on this site came out of that work. They exist because the
-              commercial options tend to solve one half of the problem: document
-              management systems route and approve but do not check quality, and proofing
-              tools check quality but do not route or approve. All of it is open source and
-              runs on infrastructure you control.
+              The games came from wanting to learn things properly: chess, Go, checkers,
+              mahjong, and driving. Each one pairs practice with a coach that explains
+              what happened. The rest are tools I built to answer a question of my own.
             </p>
             <p>
-              Source for everything lives on
+              Source for the public projects lives on
               <a href="https://github.com/eputnam77" rel="me noopener">GitHub</a>.
-              Issues and pull requests are welcome on any of the repositories.
+              Issues and pull requests are welcome.
             </p>
           </div>
           <p class="note">

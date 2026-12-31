@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://eputnam77.github.io/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -23,29 +23,36 @@
   </url>
 
   <url>
-    <loc>https://eputnam77.github.io/projects/simpledocreview/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://eputnam77.github.io/projects/putnamracingacademy/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://eputnam77.github.io/projects/doceditorplayground/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://eputnam77.github.io/projects/topstateheatmap/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://eputnam77.github.io/projects/piecefirstchess/</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://eputnam77.github.io/projects/sellingpriceestimator/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <loc>https://eputnam77.github.io/projects/fullhouse/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://eputnam77.github.io/projects/thirdwind/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://eputnam77.github.io/projects/tilefirstmahjong/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -58,13 +65,6 @@
   </url>
 
   <url>
-    <loc>https://eputnam77.github.io/projects/piecefirstchess/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://eputnam77.github.io/projects/piecefirstcheckers/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -72,8 +72,29 @@
   </url>
 
   <url>
-    <loc>https://eputnam77.github.io/projects/tilefirstmahjong/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://eputnam77.github.io/projects/doceditorplayground/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://eputnam77.github.io/projects/sellingpriceestimator/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://eputnam77.github.io/projects/simpledocreview/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://eputnam77.github.io/projects/topstateheatmap/</loc>
+    <lastmod>2026-08-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

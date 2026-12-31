@@ -1,0 +1,16 @@
+# GitLab Pages deploy for a plain static site whose root IS the repo root.
+# GitHub Pages serves this repo directly; GitLab needs the files staged in public/.
+pages:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - mkdir -p public
+    - >
+      find . -mindepth 1 -maxdepth 1
+      ! -name public ! -name .git ! -name .gitlab-ci.yml
+      -exec cp -r {} public/ \;
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
