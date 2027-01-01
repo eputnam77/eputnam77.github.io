@@ -30,6 +30,7 @@ llms.txt                                 Plain-text digest for AI agents
 | EP-007 | PieceFirst Chess | [/projects/piecefirstchess/](https://eputnam77.github.io/projects/piecefirstchess/) | [repo](https://github.com/eputnam77/PieceFirstChess) |
 | EP-009 | FullHouse | [/projects/fullhouse/](https://eputnam77.github.io/projects/fullhouse/) | In development |
 | EP-008 | Third Wind | [/projects/thirdwind/](https://eputnam77.github.io/projects/thirdwind/) | In personal use |
+| EP-014 | Racing Reflex | [/projects/racingreflex/](https://eputnam77.github.io/projects/racingreflex/) | [repo](https://github.com/eputnam77/racing-reflex) |
 | EP-013 | TileFirst Mahjong | [/projects/tilefirstmahjong/](https://eputnam77.github.io/projects/tilefirstmahjong/) | [repo](https://github.com/eputnam77/TileFirstMahjong) |
 | EP-011 | StoneFirst Go | [/projects/stonefirstgo/](https://eputnam77.github.io/projects/stonefirstgo/) | [repo](https://github.com/eputnam77/StoneFirstGo) |
 | EP-012 | PieceFirst Checkers | [/projects/piecefirstcheckers/](https://eputnam77.github.io/projects/piecefirstcheckers/) | [repo](https://github.com/eputnam77/PieceFirstCheckers) |

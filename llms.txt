@@ -1,7 +1,7 @@
 # Eric Putnam — Documentation Tools, Games, and Other Software
 
 > Eric Putnam is a technical writer who builds documentation tools, games that coach the
-> player, home and health apps, and data tools. Ten projects are public on GitHub at
+> player, home and health apps, and data tools. Eleven projects are public on GitHub at
 > https://github.com/eputnam77 and free to use. Putnam Racing Academy, FullHouse, and Third
 > Wind are described here but are not available to download.
 
@@ -24,6 +24,8 @@ Site: https://eputnam77.github.io/
 - [Putnam Racing Academy](https://eputnam77.github.io/projects/putnamracingacademy/) (EP-010): Driver-training mod for BeamNG.drive 0.41 on Windows, in development and not yet available to download. A step-by-step curriculum of 45 drills on dirt, gravel, pavement, and packed snow; the mod scores 43 from measured driving data and the player scores two. A coach says what to change on the next run, and progress moves from Practicing to Passed to Retained. Based on Rally Academy by Paul Martins (https://github.com/p25marti/rally-academy). Lua, Vue, and Python, MIT license. Not affiliated with BeamNG or any driving school.
 
 - [PieceFirst Chess](https://eputnam77.github.io/projects/piecefirstchess/) (EP-007): Browser game for playing full chess games against Stockfish 18 or a simpler built-in engine. A coach asks one to three questions before each move, challenges serious mistakes before they are played, says why each move was good or bad, and remembers what to work on. Runs entirely in the browser with no account. Began as a fork of Chess King by Shudipto Trafder (https://github.com/Iamsdt/chess). JavaScript, MIT license; includes Stockfish, which is GPL-3.0. Play: https://eputnam77.github.io/PieceFirstChess/. Repository: https://github.com/eputnam77/PieceFirstChess
+
+- [Racing Reflex](https://eputnam77.github.io/projects/racingreflex/) (EP-014): Browser practice for racing and rally drivers, in seven short exercises: choosing the gap when a car ahead loses control, remembering pace notes called one to three corners ahead, spotting brake lights and cars alongside, judging how tight a corner is, judging closing speed, FIA flag meanings, and start lights. Each run ends with one tip, and results are compared only with the player's own. Makes no claim that it makes anyone faster in a car. No account; results stay in the browser. JavaScript, MIT license. Play: https://eputnam77.github.io/racing-reflex/. Repository: https://github.com/eputnam77/racing-reflex
 
 - [TileFirst Mahjong](https://eputnam77.github.io/projects/tilefirstmahjong/) (EP-013): Browser game for learning American mahjong through full four-player games, including the Charleston, calls and jokers, against AI players at five levels. A coach asks questions before the move, challenges serious mistakes without giving the answer, offers clues, and explains every decision. Uses an original practice card, not the National Mah Jongg League's card, and is not affiliated with the League. Its engine was written for this game. Coach adapted from GoYomi by Frank Force. JavaScript, GPL-3.0. Play: https://eputnam77.github.io/TileFirstMahjong/. Repository: https://github.com/eputnam77/TileFirstMahjong
 
