@@ -1,7 +1,7 @@
 # Eric Putnam — Documentation Tools, Games, and Other Software
 
 > Eric Putnam is a technical writer who builds documentation tools, games that coach the
-> player, home and health apps, and data tools. Eleven projects are public on GitHub at
+> player, home and health apps, and data tools. Ten projects are public on GitHub at
 > https://github.com/eputnam77 and free to use. Putnam Racing Academy, FullHouse, and Third
 > Wind are described here but are not available to download.
 
@@ -13,9 +13,7 @@ Site: https://eputnam77.github.io/
 
 - [SimpleDocReview](https://eputnam77.github.io/projects/simpledocreview/) (EP-005): Lightweight, local-first document review and approval tool for DOCX, Markdown, and text files up to 5 MB. Runs on your own computer, keeps documents and review data local, and requires only Python 3.10+ with no third-party packages. Assign reviewers, collect comments and change requests, record approvals with name and UTC timestamp, and track a document activity timeline. Deliberately does NOT provide authentication, role-based access control, revision history, cryptographic signatures, or a tamper-evident audit log — use DocReview360 when those are required. Python. Repository: https://github.com/eputnam77/SimpleDocReview
 
-## Writing standards and authoring
-
-- [FedStyleValidator](https://eputnam77.github.io/projects/fedstylevalidator/) (EP-001): Also called Federal Style Validator or FSV. Checks Word `.docx` documents against federal writing, formatting, accessibility, and terminology rules. Built for scanning Advisory Circulars, Orders, and other federal documents before review or publication. Built-in rule packs for federal, FAA, DOT OGC, plain language, accessibility, and external prose checks. Reports issues by category and severity. Output formats: JSON, text, HTML, SARIF, JUnit, DOCX, PDF — suitable for CI pipelines. CLI plus a FastAPI backend and React UI in source checkouts. Python 3.11–3.13, on PyPI as `fedstylevalidator`. A live browser demo runs as a Hugging Face Space at https://huggingface.co/spaces/Hoctar77/fedstylevalidator, so a document can be checked without installing anything. Repository: https://github.com/eputnam77/FedStyleValidator. Independent project — not affiliated with or endorsed by the U.S. Government, the FAA, or any agency.
+## Authoring
 
 - [DocEditorPlayground](https://eputnam77.github.io/projects/doceditorplayground/) (EP-004): Compares six open-source rich-text authoring editors — TipTap, Toast UI Editor, Editor.js, Slate, Lexical, and CKEditor 5 — inside one consistent full-page UI. A shared workspace shell supplies navigation, theme toggle, controls, diagnostics, and comments so each editor can be run through the same test flow, making a like-for-like evaluation possible. Next.js, TypeScript, Tailwind CSS; Vitest and Playwright for tests; npm only. GPL-3.0. Repository: https://github.com/eputnam77/DocEditorPlayground
 
@@ -52,4 +50,4 @@ SimpleDocReview is for individuals and small teams that want a private review wo
 ## Optional
 
 - [GitHub profile](https://github.com/eputnam77): Canonical source for the public projects; issues and pull requests welcome.
-- [Hugging Face profile](https://huggingface.co/Hoctar77): Hosts the FedStyleValidator live demo Space. Additional project demos are in progress.
+- [Hugging Face profile](https://huggingface.co/Hoctar77): Hosts live demo Spaces. Additional project demos are in progress.

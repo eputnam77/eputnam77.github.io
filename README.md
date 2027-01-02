@@ -25,7 +25,6 @@ llms.txt                                 Plain-text digest for AI agents
 | ID | Project | Page | Repository or status |
 | --- | --- | --- | --- |
 | EP-003 | DocReview360 | [/projects/docreview360/](https://eputnam77.github.io/projects/docreview360/) | [repo](https://github.com/eputnam77/DocReview360) |
-| EP-001 | FedStyleValidator | [/projects/fedstylevalidator/](https://eputnam77.github.io/projects/fedstylevalidator/) | [repo](https://github.com/eputnam77/FedStyleValidator) |
 | EP-010 | Putnam Racing Academy | [/projects/putnamracingacademy/](https://eputnam77.github.io/projects/putnamracingacademy/) | In development |
 | EP-007 | PieceFirst Chess | [/projects/piecefirstchess/](https://eputnam77.github.io/projects/piecefirstchess/) | [repo](https://github.com/eputnam77/PieceFirstChess) |
 | EP-009 | FullHouse | [/projects/fullhouse/](https://eputnam77.github.io/projects/fullhouse/) | In development |
