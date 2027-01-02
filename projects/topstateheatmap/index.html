@@ -35,6 +35,7 @@
       "name": "TopStateHeatmap",
       "alternateName": "U.S. Habitability and Living Standards Heatmap",
       "url": "https://eputnam77.github.io/projects/topstateheatmap/",
+      "sameAs": "https://eputnam77.github.io/TopStateHeatmap/",
       "description": "A local Python dashboard that ranks the 50 U.S. states by habitability, cost of living, living standard, income, education, healthcare, safety, environment, and economy, plus an equal-weighted overall score. It caches processed public data locally and draws on Census ACS, BEA regional price parities, BLS, FHFA, EPA AirData, HRSA, CDC PLACES, the FEMA National Risk Index, NOAA/NEMAC Climate Explorer ACIS LOCA projections, NCES NAEP, and an OpenCrime summary of FBI data.",
       "applicationCategory": "BrowserApplication",
       "applicationSubCategory": "Public-data dashboard",
@@ -103,7 +104,7 @@
     <!-- ============ Hero ============ -->
     <section class="band band--open" aria-labelledby="title">
       <div class="spread">
-        <p class="margin-note rise" data-d="1">EP-006<br>Data<br>Python<br>Public data</p>
+        <p class="margin-note rise" data-d="1">EP-006<br>Data<br>Python<br>Live demo</p>
         <div>
           <h1 class="display rise" id="title" data-d="1">TopState<wbr>Heatmap</h1>
           <div class="changebar rise" data-d="2">
@@ -115,13 +116,8 @@
           </div>
 
           <ul class="actions rise" data-d="3">
+            <li><a class="btn btn--mark" href="https://eputnam77.github.io/TopStateHeatmap/">Try the live demo <span class="btn__arrow">&rarr;</span></a></li>
             <li><a class="btn btn--mark" href="https://github.com/eputnam77/TopStateHeatmap" rel="noopener">View on GitHub <span class="btn__arrow">&rarr;</span></a></li>
-            <!-- TODO: uncomment when the TopStateHeatmap Space is public.
-                 Confirm the slug first: huggingface.co/spaces/Hoctar77/topstateheatmap
-                 Also add a Live demo row to the Details table, set the
-                 margin note to "Live demo", and add "sameAs" to the JSON-LD.
-            <li><a class="btn btn--mark" href="https://huggingface.co/spaces/Hoctar77/topstateheatmap" rel="noopener">Try the live demo <span class="btn__arrow">&rarr;</span></a></li>
-            -->
           </ul>
         </div>
       </div>
@@ -158,7 +154,7 @@
               is seeing which states hold up across every dimension rather than winning one.
             </p>
             <p>
-              Everything runs locally. The app caches processed public data in
+              The app runs on your own machine; the live demo is a saved copy of the same dashboard. The app caches processed public data in
               <code>data/cache/state_scores.json</code>, so a run after the first does not
               re-fetch from the source agencies.
             </p>
@@ -258,9 +254,11 @@ python app.py</code></pre>
               <tbody>
                 <tr><th scope="row">Catalog ID</th><td>EP-006</td></tr>
                 <tr><th scope="row">Repository</th><td><a href="https://github.com/eputnam77/TopStateHeatmap" rel="noopener">github.com/eputnam77/TopStateHeatmap</a></td></tr>
+                <tr><th scope="row">Live demo</th><td><a href="https://eputnam77.github.io/TopStateHeatmap/">eputnam77.github.io/TopStateHeatmap</a></td></tr>
                 <tr><th scope="row">Coverage</th><td>50 U.S. states</td></tr>
                 <tr><th scope="row">Scores</th><td>Habitability, cost of living, living standard, income, education, healthcare, safety, environment, economy, overall</td></tr>
                 <tr><th scope="row">Local port</th><td><code>127.0.0.1:4176</code></td></tr>
+                <tr><th scope="row">Data updated</th><td>January 2, 2027. Most sources use their newest complete release; HRSA figures are from May 29, 2026.</td></tr>
                 <tr><th scope="row">Data cache</th><td><code>data/cache/state_scores.json</code></td></tr>
                 <tr><th scope="row">Tests</th><td>Ruff and pytest; API end-to-end tests use deterministic synthetic data and make no network calls</td></tr>
                 <tr><th scope="row">Author</th><td>Eric Putnam</td></tr>
