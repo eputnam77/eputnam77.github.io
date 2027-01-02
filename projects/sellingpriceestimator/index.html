@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>SellingPriceEstimator — Work Out What a Used Item Should Sell For</title>
-<meta name="description" content="SellingPriceEstimator is an open-source Python tool that estimates optimal selling prices for used items using category-specific depreciation models, item condition, optional market price comparisons, and how urgently you need to sell. CLI and web interface, MIT licensed.">
+<meta name="description" content="SellingPriceEstimator is an open-source Python tool that estimates selling prices for used items using category-specific depreciation rates, item condition, optional market price comparisons, and how urgently you need to sell. CLI and web interface, MIT licensed.">
 <link rel="canonical" href="https://eputnam77.github.io/projects/sellingpriceestimator/">
 <meta name="author" content="Eric Putnam">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Eric Putnam">
 <meta property="og:title" content="SellingPriceEstimator — Work Out What a Used Item Should Sell For">
-<meta property="og:description" content="Open-source pricing calculator using depreciation models, condition, market comparisons, and sale urgency.">
+<meta property="og:description" content="Open-source pricing calculator using depreciation rates, condition, market comparisons, and sale urgency.">
 <meta property="og:url" content="https://eputnam77.github.io/projects/sellingpriceestimator/">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -35,7 +35,7 @@
       "name": "SellingPriceEstimator",
       "alternateName": "Item Pricing Calculator",
       "url": "https://eputnam77.github.io/projects/sellingpriceestimator/",
-      "description": "A Python application that helps determine optimal selling prices for used items based on category-specific depreciation models, item condition, market price comparisons, and sale urgency. Includes an interactive command-line interface and a browser-based UI.",
+      "description": "A Python application that helps determine selling prices for used items based on category-specific depreciation rates, item condition, market price comparisons, and sale urgency. Includes an interactive command-line interface and a browser-based UI.",
       "applicationCategory": "FinanceApplication",
       "applicationSubCategory": "Pricing calculator",
       "operatingSystem": "Linux, macOS, Windows",
@@ -48,7 +48,7 @@
       "author": { "@id": "https://eputnam77.github.io/#person" },
       "screenshot": "https://eputnam77.github.io/assets/img/sellingpriceestimator-2.png",
       "featureList": [
-        "Category-specific depreciation models",
+        "Category-specific depreciation rates",
         "Condition-based price adjustment from brand new to poor",
         "Sale urgency options trading speed against value",
         "Optional market price comparison research via shopping search results",
@@ -73,7 +73,7 @@
           "name": "What item categories does SellingPriceEstimator support?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It supports several categories with their own depreciation models, including electronics, musical instruments, auto parts, furniture, sporting goods, and collectibles."
+            "text": "It supports several categories with their own depreciation rates, including electronics, musical instruments, auto parts, furniture, sporting goods, and collectibles."
           }
         },
         {
@@ -81,7 +81,7 @@
           "name": "Does SellingPriceEstimator need API keys?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The core estimate runs entirely offline from the depreciation models. API keys are optional and only enable the extra research features: a SerpAPI key turns on market price comparison, and a social sentiment provider URL and key turn on the sentiment snapshot."
+            "text": "No. The core estimate runs entirely offline from the depreciation rates. API keys are optional and only enable the extra research features: a SerpAPI key turns on market price comparison, and a social sentiment provider URL and key turn on the sentiment snapshot."
           }
         }
       ]
@@ -162,7 +162,8 @@
               Most pricing advice for used goods is a single percentage rule applied to
               everything, which is why a three-year-old laptop and a three-year-old guitar get
               valued the same way when they should not. This tool uses category-specific
-              depreciation models instead, then adjusts for the condition of the actual item.
+              yearly depreciation rates instead, then adjusts for the condition of the actual item.
+              The rates are fixed estimates, not figures taken from market data.
             </p>
             <p>
               The last input is the one people skip: urgency. A price optimized for maximum
@@ -185,7 +186,7 @@
               <h3>Category depreciation</h3>
               <p>
                 Electronics, musical instruments, auto parts, furniture, sporting goods, and
-                collectibles each get their own model.
+                collectibles each get their own yearly rate.
               </p>
             </li>
             <li>

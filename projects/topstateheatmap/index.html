@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>TopStateHeatmap — Rank U.S. States on Habitability and Living Costs</title>
-<meta name="description" content="TopStateHeatmap is a local Python dashboard that ranks the 50 U.S. states by habitability, cost of living, living standard, income, education, healthcare, and an equal-weighted overall score, built from Census ACS, BEA, CDC PLACES, FEMA, NOAA, and NCES public data.">
+<meta name="description" content="TopStateHeatmap is a local Python dashboard that ranks the 50 U.S. states by habitability, cost of living, living standard, income, education, healthcare, safety, environment, and economy, plus an equal-weighted overall score, built from public data.">
 <link rel="canonical" href="https://eputnam77.github.io/projects/topstateheatmap/">
 <meta name="author" content="Eric Putnam">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Eric Putnam">
 <meta property="og:title" content="TopStateHeatmap — Rank U.S. States on Habitability and Living Costs">
-<meta property="og:description" content="A local Python dashboard ranking U.S. states on habitability, cost of living, income, education, and healthcare from public federal data.">
+<meta property="og:description" content="A local Python dashboard ranking U.S. states on nine measures, from cost of living to safety, using mostly federal public data.">
 <meta property="og:url" content="https://eputnam77.github.io/projects/topstateheatmap/">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -35,7 +35,7 @@
       "name": "TopStateHeatmap",
       "alternateName": "U.S. Habitability and Living Standards Heatmap",
       "url": "https://eputnam77.github.io/projects/topstateheatmap/",
-      "description": "A local Python dashboard that ranks the 50 U.S. states by habitability, cost of living, living standard, income, education, healthcare, and an equal-weighted overall score. It caches processed public data locally and draws on Census ACS, BEA regional price parities, CDC PLACES, the FEMA National Risk Index, NOAA/NEMAC Climate Explorer ACIS LOCA projections, and NCES NAEP.",
+      "description": "A local Python dashboard that ranks the 50 U.S. states by habitability, cost of living, living standard, income, education, healthcare, safety, environment, and economy, plus an equal-weighted overall score. It caches processed public data locally and draws on Census ACS, BEA regional price parities, BLS, FHFA, EPA AirData, HRSA, CDC PLACES, the FEMA National Risk Index, NOAA/NEMAC Climate Explorer ACIS LOCA projections, NCES NAEP, and an OpenCrime summary of FBI data.",
       "applicationCategory": "BrowserApplication",
       "applicationSubCategory": "Public-data dashboard",
       "operatingSystem": "Linux, macOS, Windows",
@@ -47,7 +47,7 @@
       "author": { "@id": "https://eputnam77.github.io/#person" },
       "screenshot": "https://eputnam77.github.io/assets/img/topstateheatmap-1.png",
       "featureList": [
-        "Ranks all 50 U.S. states across seven scores",
+        "Ranks all 50 U.S. states across nine categories and an overall score",
         "Equal-weighted overall score",
         "Local caching of processed public data",
         "Refresh-only mode to rebuild the data cache",
@@ -57,12 +57,17 @@
     {
       "@type": "Dataset",
       "name": "State habitability and living-standard scores",
-      "description": "Processed per-state scores for habitability, cost of living, living standard, income, education, and healthcare, derived from U.S. public data sources and cached locally by TopStateHeatmap.",
+      "description": "Processed per-state scores for habitability, cost of living, living standard, income, education, healthcare, safety, environment, and economy, derived from public data sources and cached locally by TopStateHeatmap.",
       "creator": { "@id": "https://eputnam77.github.io/#person" },
       "spatialCoverage": "United States",
       "isBasedOn": [
         "U.S. Census Bureau American Community Survey (ACS)",
         "Bureau of Economic Analysis regional price parities",
+        "BLS Local Area Unemployment Statistics",
+        "FHFA House Price Index",
+        "EPA AirData",
+        "HRSA Health Professional Shortage Areas",
+        "OpenCrime summary of FBI crime data",
         "CDC PLACES",
         "FEMA National Risk Index",
         "NOAA/NEMAC Climate Explorer ACIS LOCA projections",
@@ -103,8 +108,8 @@
           <h1 class="display rise" id="title" data-d="1">TopState<wbr>Heatmap</h1>
           <div class="changebar rise" data-d="2">
             <p class="lede">
-              Ranks all 50 U.S. states on habitability, cost, income, education, and
-              healthcare &mdash; from <em style="font-style:italic;color:var(--mark)">public
+              Ranks all 50 U.S. states on nine measures, from cost of living to
+              safety &mdash; from <em style="font-style:italic;color:var(--mark)">public
               federal data</em>, on your own machine.
             </p>
           </div>
@@ -146,8 +151,9 @@
           <h2 class="section-title" id="what-title">What it measures</h2>
           <div class="prose">
             <p>
-              Seven scores per state: habitability, cost of living, living standard, income,
-              education, healthcare, and an equal-weighted overall score that combines them.
+              Nine scores per state: habitability, cost of living, living standard, income,
+              education, healthcare, safety, environment, and economy. An overall score averages
+              all nine equally.
               The weighting is deliberately flat rather than tuned &mdash; the interesting part
               is seeing which states hold up across every dimension rather than winning one.
             </p>
@@ -192,6 +198,27 @@
               <h3>NCES NAEP</h3>
               <p>National Assessment of Educational Progress results for education scoring.</p>
             </li>
+            <li>
+              <h3>BLS</h3>
+              <p>State unemployment rates for the economy and living standard scores.</p>
+            </li>
+            <li>
+              <h3>FHFA</h3>
+              <p>House price growth for the cost of living score.</p>
+            </li>
+            <li>
+              <h3>EPA AirData</h3>
+              <p>Annual air quality readings for the environment score.</p>
+            </li>
+            <li>
+              <h3>HRSA</h3>
+              <p>Health professional shortage areas for the healthcare score.</p>
+            </li>
+            <li>
+              <h3>OpenCrime</h3>
+              <p>A third-party summary of FBI crime data for the safety score, used because the FBI
+                service was not available to the app.</p>
+            </li>
           </ul>
           <p class="note">
             <strong>On the 100-year view.</strong> It is labeled a <code>2100 proxy</code> and
@@ -232,7 +259,7 @@ python app.py</code></pre>
                 <tr><th scope="row">Catalog ID</th><td>EP-006</td></tr>
                 <tr><th scope="row">Repository</th><td><a href="https://github.com/eputnam77/TopStateHeatmap" rel="noopener">github.com/eputnam77/TopStateHeatmap</a></td></tr>
                 <tr><th scope="row">Coverage</th><td>50 U.S. states</td></tr>
-                <tr><th scope="row">Scores</th><td>Habitability, cost of living, living standard, income, education, healthcare, overall</td></tr>
+                <tr><th scope="row">Scores</th><td>Habitability, cost of living, living standard, income, education, healthcare, safety, environment, economy, overall</td></tr>
                 <tr><th scope="row">Local port</th><td><code>127.0.0.1:4176</code></td></tr>
                 <tr><th scope="row">Data cache</th><td><code>data/cache/state_scores.json</code></td></tr>
                 <tr><th scope="row">Tests</th><td>Ruff and pytest; API end-to-end tests use deterministic synthetic data and make no network calls</td></tr>
